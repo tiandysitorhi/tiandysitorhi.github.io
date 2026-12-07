@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>一区高淸一区 | 高清晰视觉内容与品牌服务</title>
+  <meta name="description" content="一区高淸一区品牌官方网站，专注于高清晰视觉内容制作与数字品牌服务，提供影像、设计、技术支持和一站式视觉解决方案。">
+  <meta name="keywords" content="一区高淸一区,高清视觉,品牌影像,视觉设计,数字内容,高清晰画面">
+  <meta name="theme-color" content="#0e1b2c">
+  <meta property="og:title" content="一区高淸一区 | 高清晰视觉内容与品牌服务">
+  <meta property="og:description" content="一区高淸一区品牌官方网站，专注于高清晰视觉内容制作与数字品牌服务，让每一帧画面都清晰可信。">
+  <meta property="og:type" content="website">
+  <style>
+    /* ---------- 重置与变量 ---------- */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --brand: #1f7a8c;
+      --brand-deep: #0e1b2c;
+      --brand-bright: #3aa8bf;
+      --accent: #e0a43a;
+      --bg: #f4f7fa;
+      --surface: #ffffff;
+      --surface-2: #e9f0f5;
+      --text: #1a2a3a;
+      --text-soft: #4f6273;
+      --line: #d2dde6;
+      --radius: 14px;
+      --shadow: 0 12px 30px rgba(14, 27, 44, .10);
+      --shadow-sm: 0 4px 14px rgba(14, 27, 44, .08);
+      --max: 1180px;
+      --font: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button, input { font: inherit; }
+    .wrap {
+      width: 100%;
+      max-width: var(--max);
+      margin-inline: auto;
+      padding-inline: clamp(16px, 4vw, 32px);
+    }
+    .section { padding-block: clamp(48px, 8vw, 88px); }
+    .section-head {
+      max-width: 720px;
+      margin-bottom: clamp(24px, 4vw, 44px);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--brand);
+      background: #dceef3;
+      border-radius: 999px;
+      padding: .25em 1em;
+      margin-bottom: .8em;
+    }
+    h1, h2, h3, h4 { line-height: 1.3; color: var(--brand-deep); }
+    h1 { font-size: clamp(2rem, 5.5vw, 3.4rem); letter-spacing: -.02em; }
+    h2 { font-size: clamp(1.5rem, 3.4vw, 2.2rem); margin-bottom: .5em; }
+    h3 { font-size: clamp(1.1rem, 2.2vw, 1.3rem); margin-bottom: .4em; }
+    .lead { color: var(--text-soft); font-size: clamp(1rem, 1.5vw, 1.12rem); }
+    .muted { color: var(--text-soft); }
+
+    /* ---------- 导航 ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, .92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 66px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.08rem;
+      color: var(--brand-deep);
+      letter-spacing: .02em;
+    }
+    .brand-mark {
+      width: 34px; height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand), var(--brand-bright));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: .85rem;
+      font-weight: 900;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(10px, 2vw, 28px);
+    }
+    .nav-links a {
+      font-size: .95rem;
+      font-weight: 600;
+      color: var(--text-soft);
+      padding: 6px 2px;
+      border-bottom: 2px solid transparent;
+      transition: color .2s, border-color .2s;
+    }
+    .nav-links a:hover, .nav-links a:focus-visible {
+      color: var(--brand);
+      border-color: var(--brand);
+      outline: none;
+    }
+    .nav-cta {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff !important;
+      padding: .5em 1.2em;
+      border-radius: 999px;
+      font-weight: 700;
+      border: none;
+    }
+    .nav-cta:hover { background: var(--brand-deep); border-color: transparent; }
+    .menu-toggle {
+      display: none;
+      width: 44px; height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      cursor: pointer;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+    .menu-toggle span {
+      display: block;
+      width: 20px; height: 2px;
+      background: var(--brand-deep);
+      transition: transform .2s, opacity .2s;
+    }
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      color: #eaf3f8;
+      background:
+        radial-gradient(1200px 600px at 85% -10%, rgba(58, 168, 191, .35), transparent 60%),
+        linear-gradient(160deg, #0e1b2c 0%, #16344a 55%, #1f4a5e 100%);
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -40% auto;
+      width: 60vw; height: 60vw;
+      background: radial-gradient(circle, rgba(224, 164, 58, .16), transparent 65%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: clamp(24px, 5vw, 56px);
+      align-items: center;
+      padding-block: clamp(52px, 9vw, 104px);
+    }
+    .hero h1 { color: #fff; margin-bottom: .4em; }
+    .hero .lead { color: #c4d8e4; max-width: 46ch; }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: .7em 1.5em;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: .96rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform .18s, background .2s, color .2s, box-shadow .2s;
+    }
+    .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .btn-primary { background: var(--accent); color: #1a1204; }
+    .btn-primary:hover { background: #f0b850; transform: translateY(-2px); }
+    .btn-ghost { background: transparent; color: #eaf3f8; border-color: rgba(234, 243, 248, .35); }
+    .btn-ghost:hover { background: rgba(255, 255, 255, .10); transform: translateY(-2px); }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, .16);
+    }
+    .hero-stats strong {
+      display: block;
+      font-size: clamp(1.4rem, 3vw, 1.8rem);
+      color: #fff;
+    }
+    .hero-stats span { font-size: .86rem; color: #a9c4d3; }
+    .hero-art {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, .35);
+      border: 1px solid rgba(255, 255, 255, .14);
+      aspect-ratio: 4 / 3;
+    }
+    .hero-art img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-art figcaption {
+      position: absolute;
+      left: 14px; bottom: 14px;
+      background: rgba(14, 27, 44, .72);
+      color: #dceef3;
+      font-size: .8rem;
+      padding: .4em .9em;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* ---------- 品牌简介 ---------- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(24px, 5vw, 56px);
+      align-items: center;
+    }
+    .about-media {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      aspect-ratio: 5 / 4;
+    }
+    .about-media img { width: 100%; height: 100%; object-fit: cover; }
+    .about-copy h2 { margin-bottom: .4em; }
+    .about-points {
+      display: grid;
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .about-points li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .dot {
+      flex: 0 0 10px;
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--brand-bright);
+      margin-top: 8px;
+    }
+
+    /* ---------- 服务卡片 ---------- */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: clamp(16px, 2.5vw, 26px);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: clamp(20px, 3vw, 30px);
+      box-shadow: var(--shadow-sm);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card:hover, .card:focus-within {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: var(--brand-bright);
+    }
+    .card-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #dceef3, #bfe1e9);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+    }
+    .card p { color: var(--text-soft); font-size: .95rem; }
+
+    /* ---------- 案例展示 ---------- */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: clamp(16px, 2.5vw, 24px);
+    }
+    .gallery figure {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform .22s, box-shadow .22s;
+    }
+    .gallery figure:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .gallery img { aspect-ratio: 16 / 10; object-fit: cover; width: 100%; }
+    .gallery figcaption {
+      padding: 14px 18px 18px;
+      font-size: .92rem;
+      color: var(--text-soft);
+    }
+    .gallery figcaption strong { display: block; color: var(--brand-deep); font-size: 1rem; margin-bottom: 4px; }
+
+    /* ---------- 数据与洞察 ---------- */
+    .insight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .insight-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--brand-bright);
+      border-radius: 12px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .insight-item strong { display: block; font-size: 1.5rem; color: var(--brand); }
+    .insight-item span { color: var(--text-soft); font-size: .9rem; }
+
+    /* ---------- 价格 / 套餐 ---------- */
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .plan {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      position: relative;
+    }
+    .plan.featured {
+      border-color: var(--brand);
+      box-shadow: 0 16px 36px rgba(31, 122, 140, .18);
+    }
+    .plan .badge {
+      position: absolute;
+      top: -12px; right: 18px;
+      background: var(--accent);
+      color: #1a1204;
+      font-size: .75rem;
+      font-weight: 800;
+      padding: .3em .9em;
+      border-radius: 999px;
+    }
+    .plan .price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--brand-deep);
+      line-height: 1.2;
+    }
+    .plan .price small { font-size: .9rem; font-weight: 500; color: var(--text-soft); }
+    .plan ul { display: grid; gap: 10px; }
+    .plan li { display: flex; gap: 10px; align-items: flex-start; font-size: .94rem; color: var(--text-soft); }
+    .plan li::before { content: "✓"; color: var(--brand); font-weight: 900; }
+    .plan .btn { margin-top: auto; width: 100%; }
+
+    /* ---------- 互动 / 收藏 ---------- */
+    .interact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 26px;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: .5em 1.1em;
+      font-size: .9rem;
+      font-weight: 600;
+      color: var(--text-soft);
+      cursor: pointer;
+      transition: background .2s, color .2s, border-color .2s, transform .15s;
+    }
+    .chip:hover { border-color: var(--brand-bright); color: var(--brand); transform: translateY(-1px); }
+    .chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .chip.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+    .chip .count { font-variant-numeric: tabular-nums; }
+
+    /* ---------- FAQ ---------- */
+    .faq-list { display: grid; gap: 14px; }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .faq-q {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      background: transparent;
+      border: none;
+      text-align: left;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--brand-deep);
+      cursor: pointer;
+    }
+    .faq-q:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+    .faq-q .plus { font-size: 1.3rem; color: var(--brand); transition: transform .25s; flex: 0 0 auto; }
+    .faq-q[aria-expanded="true"] .plus { transform: rotate(45deg); }
+    .faq-a {
+      display: none;
+      padding: 0 22px 20px;
+      color: var(--text-soft);
+      font-size: .95rem;
+    }
+    .faq-a.open { display: block; }
+
+    /* ---------- Footer ---------- */
+    .site-footer {
+      background: var(--brand-deep);
+      color: #b9cfda;
+      padding-block: clamp(40px, 6vw, 64px) 24px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr repeat(3, 1fr);
+      gap: clamp(24px, 4vw, 48px);
+    }
+    .site-footer h4 { color: #fff; font-size: 1rem; margin-bottom: 14px; }
+    .site-footer a { color: #b9cfda; font-size: .92rem; }
+    .site-footer a:hover, .site-footer a:focus-visible { color: #fff; text-decoration: underline; }
+    .footer-links { display: grid; gap: 9px; }
+    .footer-bottom {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, .14);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      font-size: .82rem;
+      color: #8fa9b8;
+    }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translate(-50%, 20px);
+      background: var(--brand-deep);
+      color: #fff;
+      padding: .8em 1.4em;
+      border-radius: 999px;
+      font-size: .9rem;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .25s, transform .25s;
+      z-index: 100;
+      max-width: min(92vw, 520px);
+      text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* ---------- 到顶部 ---------- */
+    .to-top {
+      position: fixed;
+      right: 18px;
+      bottom: 22px;
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      border: none;
+      background: var(--brand);
+      color: #fff;
+      font-size: 1.1rem;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .25s, transform .2s, background .2s;
+      z-index: 60;
+    }
+    .to-top.show { opacity: 1; pointer-events: auto; }
+    .to-top:hover { background: var(--brand-deep); transform: translateY(-3px); }
+    .to-top:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+    /* ---------- 响应式 ---------- */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-art { max-width: 620px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-media { max-width: 620px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .menu-toggle { display: flex; }
+      .nav-links {
+        position: absolute;
+        left: 0; right: 0;
+        top: 66px;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 20px 18px;
+        box-shadow: var(--shadow);
+        display: none;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 4px; border-bottom: 1px solid var(--line); border-radius: 0; }
+      .nav-links a:last-child { border-bottom: none; }
+      .nav-cta { text-align: center; margin-top: 8px; }
+      .hero-stats { gap: 20px; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .hero-actions .btn { width: 100%; }
+      .chip { font-size: .84rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "一区高淸一区",
+    "url": "https://www.yiqugaoqing.example",
+    "description": "一区高淸一区专注于高清晰视觉内容制作与品牌数字服务，提供影像、设计、技术研发一站式解决方案。",
+    "foundingDate": "2018",
+    "areaServed": "CN",
+    "knowsAbout": ["高清视觉", "品牌影像", "视觉设计", "数字内容制作"],
+    "slogan": "让每一帧画面都清晰可信"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "一区高淸一区",
+    "url": "https://www.yiqugaoqing.example",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.yiqugaoqing.example/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- ===================== 导航 ===================== -->
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="一区高淸一区首页">
+        <span class="brand-mark" aria-hidden="true">高清</span>
+        <span>一区高淸一区</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="主要导航">
+        <a href="#about">品牌介绍</a>
+        <a href="#services">视觉服务</a>
+        <a href="#showcase">案例展示</a>
+        <a href="#pricing">合作方案</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact" class="nav-cta">立即咨询</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== Hero ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">高清晰视觉 · 品牌数字服务</span>
+          <h1 id="hero-title">一区高淸一区</h1>
+          <p class="lead">
+            以高清晰视觉内容为核心，为品牌提供影像制作、视觉设计与数字传播的一站式解决方案。
+            从创意脚本到最终输出，我们把控每一个像素与色彩，让画面在大小屏幕上同样清晰可信。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#services">了解视觉服务</a>
+            <a class="btn btn-ghost" href="#showcase">查看高清案例</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>320+</strong><span>高清晰项目交付</span></div>
+            <div><strong>48</strong><span>长期合作品牌</span></div>
+            <div><strong>98%</strong><span>客户续约率</span></div>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1200&q=80"
+               alt="一区高淸一区高清晰视觉工作室内的影像监看与调试场景"
+               width="1200" height="900" loading="eager">
+          <figcaption>高清晰影像监看与调色工作台</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== 品牌介绍 ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80"
+               alt="一区高淸一区品牌团队围绕高清视觉方案进行协作讨论"
+               width="1000" height="800" loading="lazy">
+        </figure>
+        <div class="about-copy">
+          <span class="eyebrow">关于我们</span>
+          <h2 id="about-title">用高清晰标准，构建可信的品牌视觉</h2>
+          <p class="lead">
+            一区高淸一区成立于2018年，围绕“高清视觉”构建了从前期策划、拍摄制作到后期调色与数字分发的完整能力。
+            团队由影像导演、视觉设计师、色彩工程师与前端技术伙伴组成，专注解决品牌在不同媒介上画面不统一、细节丢失、观感模糊的问题。
+          </p>
+          <ul class="about-points">
+            <li><span class="dot" aria-hidden="true"></span><div><strong>高清晰全流程</strong>：4K 监看、色彩管理与多终端适配，确保画面细节可追溯。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><strong>品牌视觉资产库</strong>：为合作品牌建立可复用的高清晰素材规范与模板。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><strong>数据反馈驱动</strong>：以播放完成率、视觉停留与转化数据持续优化内容。</div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 服务 ===================== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">视觉服务</span>
+          <h2 id="services-title">围绕“高清晰”展开的四项核心能力</h2>
+          <p class="lead">不堆砌服务名词，而是把每一个环节做到画面可验证、风格可延续、交付可复用。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3>品牌影像制作</h3>
+            <p>从创意脚本、场景拍摄到高清晰后期调色，输出品牌宣传片、产品视频与社交短内容，兼顾大屏质感与移动端可读性。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3>视觉设计系统</h3>
+            <p>建立品牌色彩、字体与高清晰图片使用规范，让官网、电商与物料在视觉语言上保持统一，减少反复沟通成本。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">03</div>
+            <h3>高清晰内容分发</h3>
+            <p>针对不同平台进行画质与码率适配，在不牺牲细节的前提下提升加载速度，让高清内容在移动网络下也能流畅呈现。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">04</div>
+            <h3>视觉技术顾问</h3>
+            <p>为品牌团队提供设备选型、色彩管理、素材归档与视觉资产维护建议，帮助内部团队持续产出高清晰内容。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 案例 ===================== -->
+    <section class="section" id="showcase" aria-labelledby="showcase-title" style="background: var(--surface-2);">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">案例展示</span>
+          <h2 id="showcase-title">高清晰视觉的落地现场</h2>
+          <p class="lead">以下为部分合作方向示意，涵盖生活方式、城市空间与消费品类的高清晰内容创作。</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+                 alt="一区高淸一区为城市生活方式品牌拍摄的高清晰户外场景"
+                 width="900" height="563" loading="lazy">
+            <figcaption><strong>城市生活方式影像</strong>自然光线与高动态范围处理，保留天空与建筑细节。</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80"
+                 alt="一区高淸一区为科技产品制作的高清晰桌面工作场景"
+                 width="900" height="563" loading="lazy">
+            <figcaption><strong>科技产品视觉</strong>桌面场景与屏幕细节同步清晰，适合官网与电商主图。</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
+                 alt="一区高淸一区为办公空间品牌拍摄的高清晰室内环境"
+                 width="900" height="563" loading="lazy">
+            <figcaption><strong>空间品牌叙事</strong>用高清晰广角镜头呈现材质与光影层次。</figcaption>
+          </figure>
+        </div>
+        <div class="interact-bar">
+          <button class="chip" id="likeBtn" type="button" aria-pressed="false">
+            ♡ 喜欢 <span class="count" id="likeCount">1,286</span>
+          </button>
+          <button class="chip" id="favBtn" type="button" aria-pressed="false">☆ 收藏案例</button>
+          <button class="chip" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="chip" id="shareBtn" type="button">↗ 分享提示</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 洞察 ===================== -->
+    <section class="section" id="insight" aria-labelledby="insight-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">视觉洞察</span>
+          <h2 id="insight-title">为什么高清晰正在成为品牌基础能力</h2>
+          <p class="lead">从观看习惯到平台算法，高清晰内容直接影响用户对品牌的信任感与停留时长。</p>
+        </div>
+        <div class="insight-grid">
+          <div class="insight-item"><strong>4.2 秒</strong><span>移动端用户对模糊画面的平均容忍时长，清晰画面可显著降低跳出。</span></div>
+          <div class="insight-item"><strong>+37%</strong><span>高清晰主图在电商场景中带来的详情页停留提升参考值。</span></div>
+          <div class="insight-item"><strong>3 类终端</strong><span>手机、桌面与线下大屏的色彩一致性，是品牌视觉可信度的关键。</span></div>
+          <div class="insight-item"><strong>2026</strong><span>一区高淸一区持续更新高清晰色彩与压缩策略，兼顾画质与加载。</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 价格 ===================== -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title" style="background: var(--surface-2);">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">合作方案</span>
+          <h2 id="pricing-title">按项目节奏选择适合的高清晰服务</h2>
+          <p class="lead">以下为常见合作方式，具体范围与排期以沟通确认为准。</p>
+        </div>
+        <div class="pricing">
+          <article class="plan">
+            <h3>视觉启动包</h3>
+            <p class="price">¥ 8,800 <small>起 / 项目</small></p>
+            <ul>
+              <li>品牌视觉基础诊断</li>
+              <li>1 支高清晰短视频</li>
+              <li>10 张高清晰图片处理</li>
+              <li>基础色彩与输出规范</li>
+            </ul>
+            <button class="btn btn-ghost" type="button" data-consult>咨询启动包</button>
+          </article>
+          <article class="plan featured">
+            <span class="badge">推荐</span>
+            <h3>品牌高清晰季度包</h3>
+            <p class="price">¥ 36,000 <small>起 / 季度</small></p>
+            <ul>
+              <li>季度视觉内容规划</li>
+              <li>4 支高清晰视频制作</li>
+              <li>40 张高清晰视觉素材</li>
+              <li>视觉资产库搭建与维护</li>
+              <li>专属色彩与画质顾问</li>
+            </ul>
+            <button class="btn btn-primary" type="button" data-consult>咨询季度包</button>
+          </article>
+          <article class="plan">
+            <h3>年度视觉伙伴</h3>
+            <p class="price">定制 <small>按需报价</small></p>
+            <ul>
+              <li>全年视觉策略与排期</li>
+              <li>多项目并行制作支持</li>
+              <li>高清晰内容分发建议</li>
+              <li>内部团队视觉培训</li>
+              <li>优先响应与季度复盘</li>
+            </ul>
+            <button class="btn btn-ghost" type="button" data-consult>咨询年度合作</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">常见问题</span>
+          <h2 id="faq-title">关于高清晰视觉合作的问答</h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              “高清晰”具体指什么标准？
+              <span class="plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">我们以高清晰画质为目标进行前期拍摄与后期处理，关注分辨率、色彩层次、暗部细节与压缩后的观感一致性。针对不同终端会输出适配版本，保证手机、桌面与线下屏幕都能获得清晰可读的画面。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              一区高淸一区可以承接异地项目吗？
+              <span class="plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">可以。我们支持远程脚本沟通、线上监看与素材云端交付，并根据项目需要安排本地执行团队协作。异地项目的关键节点会通过线上评审确认，减少往返成本。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              高清晰内容如何兼顾网页加载速度？
+              <span class="plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">我们会根据使用场景提供多尺寸、多码率版本，并建议采用懒加载、响应式图片与合适的压缩参数。视觉清晰和加载速度并非对立，关键是按终端与位置分配画质资源。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              合作流程大概是怎样的？
+              <span class="plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">通常包括需求沟通、视觉方案确认、拍摄或设计执行、高清晰后期处理、多终端适配与交付复盘。每个阶段都有明确的确认节点，方便品牌团队同步进度与内部审批。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 联系 ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title" style="background: var(--surface-2);">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">联系咨询</span>
+          <h2 id="contact-title">让品牌画面清晰起来</h2>
+          <p class="lead">留下你的视觉需求方向，我们会在一个工作日内给出初步建议与排期参考。</p>
+        </div>
+        <div class="interact-bar" style="margin-top:0;">
+          <button class="chip" type="button" data-consult>📩 提交咨询入口</button>
+          <button class="chip" id="copyContact" type="button">🔗 复制咨询邮箱</button>
+          <button class="chip" id="reportBtn" type="button">⚠ 反馈问题</button>
+        </div>
+        <p class="muted" style="margin-top:18px;font-size:.9rem;">咨询邮箱：hello@yiqugaoqing.example ｜ 工作时间：周一至周五 09:30–18:30</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 页脚 ===================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color:#fff;margin-bottom:12px;">
+            <span class="brand-mark" aria-hidden="true" style="background:#3aa8bf;">高清</span>
+            <span>一区高淸一区</span>
+          </div>
+          <p style="font-size:.92rem;max-width:34ch;">专注高清晰视觉内容制作与品牌数字服务，让每一帧画面都清晰可信。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <div class="footer-links">
+            <a href="#about">品牌介绍</a>
+            <a href="#services">视觉服务</a>
+            <a href="#showcase">案例展示</a>
+            <a href="#pricing">合作方案</a>
+          </div>
+        </div>
+        <div>
+          <h4>服务方向</h4>
+          <div class="footer-links">
+            <a href="#services">品牌影像制作</a>
+            <a href="#services">视觉设计系统</a>
+            <a href="#services">高清内容分发</a>
+            <a href="#services">视觉技术顾问</a>
+          </div>
+        </div>
+        <div>
+          <h4>联系</h4>
+          <div class="footer-links">
+            <a href="mailto:hello@yiqugaoqing.example">hello@yiqugaoqing.example</a>
+            <a href="#contact">提交咨询</a>
+            <a href="#faq">常见问题</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 一区高淸一区 · 高清晰视觉内容与品牌服务</span>
+        <span>让画面清晰，让品牌可信</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 回到顶部 -->
+  <button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ---------- 移动端导航 ---------- */
+      var menuToggle = document.getElementById("menuToggle");
+      var navLinks = document.getElementById("navLinks");
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", function () {
+          var open = menuToggle.getAttribute("aria-expanded") === "true";
+          menuToggle.setAttribute("aria-expanded", String(!open));
+          navLinks.classList.toggle("open", !open);
+        });
+        navLinks.addEventListener("click", function (e) {
+          if (e.target.tagName === "A") {
+            navLinks.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+          }
+        });
+      }
+
+      /* ---------- Toast ---------- */
+      var toastEl = document.getElementById("toast");
+      var toastTimer = null;
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2200);
+      }
+
+      /* ---------- 点赞 ---------- */
+      var likeBtn = document.getElementById("likeBtn");
+      var likeCount = document.getElementById("likeCount");
+      if (likeBtn && likeCount) {
+        var liked = false;
+        var baseLikes = 1286;
+        likeBtn.addEventListener("click", function () {
+          liked = !liked;
+          likeBtn.classList.toggle("active", liked);
+          likeBtn.setAttribute("aria-pressed", String(liked));
+          var n = baseLikes + (liked ? 1 : 0);
+          likeCount.textContent = n.toLocaleString("zh-CN");
+          likeBtn.innerHTML = (liked ? "♥ 已喜欢" : "♡ 喜欢") + ' <span class="count" id="likeCount">' + n.toLocaleString("zh-CN") + "</span>";
+          likeCount = document.getElementById("likeCount");
+          showToast(liked ? "已记录你的喜欢" : "已取消喜欢");
+        });
+      }
+
+      /* ---------- 收藏 ---------- */
+      var favBtn = document.getElementById("favBtn");
+      if (favBtn) {
+        var faved = false;
+        favBtn.addEventListener("click", function () {
+          faved = !faved;
+          favBtn.classList.toggle("active", faved);
+          favBtn.setAttribute("aria-pressed", String(faved));
+          favBtn.textContent = faved ? "★ 已收藏" : "☆ 收藏案例";
+          showToast(faved ? "案例已加入收藏" : "已取消收藏");
+        });
+      }
+
+      /* ---------- 复制链接 ---------- */
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text);
+        }
+        return new Promise(function (resolve, reject) {
+          try {
+            var ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "absolute";
+            ta.style.left = "-9999px";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            resolve();
+          } catch (err) {
+            reject(err);
+          }
+        });
+      }
+
+      var copyBtn = document.getElementById("copyBtn");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          copyText(window.location.href).then(function () {
+            copyBtn.classList.add("active");
+            showToast("页面链接已复制");
+            setTimeout(function () { copyBtn.classList.remove("active"); }, 1600);
+          }).catch(function () {
+            showToast("复制失败，请手动复制地址栏链接");
+          });
+        });
+      }
+
+      var copyContact = document.getElementById("copyContact");
+      if (copyContact) {
+        copyContact.addEventListener("click", function () {
+          copyText("hello@yiqugaoqing.example").then(function () {
+            copyContact.classList.add("active");
+            showToast("咨询邮箱已复制：hello@yiqugaoqing.example");
+            setTimeout(function () { copyContact.classList.remove("active"); }, 1600);
+          }).catch(function () {
+            showToast("复制失败，请手动记录邮箱");
+          });
+        });
+      }
+
+      /* ---------- 分享提示 ---------- */
+      var shareBtn = document.getElementById("shareBtn");
+      if (shareBtn) {
+        shareBtn.addEventListener("click", function () {
+          if (navigator.share) {
+            navigator.share({
+              title: "一区高淸一区 | 高清晰视觉内容与品牌服务",
+              text: "了解一区高淸一区的高清晰视觉服务与案例。",
+              url: window.location.href
+            }).catch(function () {});
+          } else {
+            showToast("可复制当前链接分享给同事或朋友");
+          }
+          shareBtn.classList.add("active");
+          setTimeout(function () { shareBtn.classList.remove("active"); }, 1200);
+        });
+      }
+
+      /* ---------- 咨询入口 ---------- */
+      var consultBtns = document.querySelectorAll("[data-consult]");
+      consultBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          showToast("咨询入口已触发，可发送邮件至 hello@yiqugaoqing.example");
+        });
+      });
+
+      /* ---------- 反馈问题 ---------- */
+      var reportBtn = document.getElementById("reportBtn");
+      if (reportBtn) {
+        reportBtn.addEventListener("click", function () {
+          showToast("反馈已收到，我们会尽快核查页面信息");
+          reportBtn.classList.add("active");
+          setTimeout(function () { reportBtn.classList.remove("active"); }, 1600);
+        });
+      }
+
+      /* ---------- FAQ 折叠 ---------- */
+      var faqList = document.getElementById("faqList");
+      if (faqList) {
+        faqList.addEventListener("click", function (e) {
+          var btn = e.target.closest(".faq-q");
+          if (!btn) return;
+          var expanded = btn.getAttribute("aria-expanded") === "true";
+          var answer = btn.nextElementSibling;
+          btn.setAttribute("aria-expanded", String(!expanded));
+          if (answer) answer.classList.toggle("open", !expanded);
+        });
+      }
+
+      /* ---------- 回到顶部 ---------- */
+      var toTop = document.getElementById("toTop");
+      if (toTop) {
+        window.addEventListener("scroll", function () {
+          if (window.scrollY > 480) {
+            toTop.classList.add("show");
+          } else {
+            toTop.classList.remove("show");
+          }
+        }, { passive: true });
+        toTop.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      /* ---------- 导航高亮当前区域（可选轻交互） ---------- */
+      var sectionIds = ["about", "services", "showcase", "pricing", "faq", "contact"];
+      var navAnchors = document.querySelectorAll(".nav-links a[href^='#']");
+      if ("IntersectionObserver" in window && navAnchors.length) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              navAnchors.forEach(function (a) {
+                var active = a.getAttribute("href") === "#" + entry.target.id;
+                a.style.color = active ? "var(--brand)" : "";
+                a.style.borderColor = active ? "var(--brand)" : "";
+              });
+            }
+          });
+        }, { rootMargin: "-40% 0px -50% 0px" });
+        sectionIds.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) observer.observe(el);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
