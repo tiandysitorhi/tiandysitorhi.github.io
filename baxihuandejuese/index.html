@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二次元抱枕_动漫周边睡眠抱枕_长条抱枕定制</title>
+<meta name="description" content="二次元抱枕品牌官网，专注动漫周边睡眠抱枕、长条抱枕与等身抱枕定制，精选亲肤面料与高弹填充，提供尺寸建议、清洗保养与售后保障。">
+<meta name="keywords" content="二次元抱枕,动漫周边睡眠抱枕,长条抱枕,等身抱枕,抱枕定制">
+<meta name="theme-color" content="#2c2a4a">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="二次元抱枕_动漫周边睡眠抱枕_长条抱枕定制">
+<meta property="og:description" content="专注二次元抱枕研发与定制，亲肤面料、高弹填充、可拆洗枕套，陪伴每一个熬夜看番与安睡时刻。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "二次元抱枕",
+  "description": "二次元抱枕是聚焦动漫周边睡眠抱枕、长条抱枕与等身抱枕定制的品牌，提供面料选择、填充方案与洗护指导。",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "slogan": "把喜欢的角色，抱进每一天的睡意里",
+  "areaServed": "中国大陆",
+  "foundingDate": "2016-04-12",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@example.com",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6c5ce7;
+  --brand-2:#f25f8b;
+  --brand-deep:#2c2a4a;
+  --ink:#22223a;
+  --muted:#5d5d78;
+  --line:#e3e3ef;
+  --bg:#f7f7fc;
+  --card:#ffffff;
+  --soft:#eef0ff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(44,42,74,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em;}
+h1{font-size:clamp(1.75rem,4.6vw,3rem);letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,3vw,2.1rem);}
+h3{font-size:clamp(1.08rem,1.9vw,1.3rem);}
+p{margin:0 0 1em;color:var(--muted);}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand-deep);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:.6rem;
+  color:var(--ink);font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--soft);color:var(--brand-deep);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:.65rem;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 4vw 1rem;display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;}
+  .main-nav a{padding:.7rem .4rem;border-bottom:1px solid var(--line);}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60vw 40vw at 85% 10%,rgba(108,92,231,.22),transparent 60%),
+    radial-gradient(50vw 40vw at 5% 90%,rgba(242,95,139,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f2f3ff);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.85rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:var(--soft);border-radius:999px;padding:.3rem .8rem;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(108,92,231,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(108,92,231,.34);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1rem;border-top:1px dashed var(--line);}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-deep);}
+.stat span{font-size:.82rem;color:var(--muted);}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transform:rotate(-1.2deg);}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{transform:none;}
+}
+
+/* generic section */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head p{margin-bottom:0;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 2px 10px rgba(44,42,74,.04);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6d6ee;}
+
+/* grid types */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+@media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:860px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+@media (max-width:560px){.grid-4{grid-template-columns:1fr;}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center;}
+.about-media img{border-radius:var(--radius);aspect-ratio:16/11;object-fit:cover;box-shadow:var(--shadow);}
+.about-list{list-style:none;margin:1rem 0 0;padding:0;}
+.about-list li{position:relative;padding-left:1.5rem;margin-bottom:.6rem;color:var(--ink);}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;}}
+
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem .9rem;}
+.search-box input{border:0;outline:0;font-size:.92rem;padding:.35rem 0;background:transparent;color:var(--ink);width:min(46vw,12rem);}
+.search-box button{border:0;background:var(--soft);color:var(--brand-deep);border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;}
+.search-box button:hover{background:var(--brand);color:#fff;}
+.result-note{font-size:.86rem;color:var(--muted);min-height:1.2em;}
+
+/* product cards */
+.p-card{padding:1.2rem;display:flex;flex-direction:column;height:100%;}
+.p-card figure{margin:0 0 .9rem;border-radius:12px;overflow:hidden;background:#f0f1fa;}
+.p-card figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s;}
+.p-card:hover figure img{transform:scale(1.04);}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:var(--soft);border-radius:6px;padding:.15rem .5rem;margin-bottom:.6rem;
+}
+.p-card h3{margin-bottom:.4rem;font-size:1.05rem;}
+.p-card p{font-size:.9rem;margin-bottom:.9rem;}
+.p-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.86rem;color:var(--muted);}
+.p-actions{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.8rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:#ffe9f1;border-color:var(--brand-2);color:#c8265b;}
+.mini-btn.saved{background:var(--soft);border-color:var(--brand);color:var(--brand-deep);}
+.no-result{padding:2rem 1rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* material / specs */
+.spec-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(44,42,74,.04);}
+.spec-table th,.spec-table td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.92rem;}
+.spec-table th{background:var(--soft);color:var(--brand-deep);font-weight:700;width:34%;}
+.spec-table tr:last-child th,.spec-table tr:last-child td{border-bottom:0;}
+.table-wrap{overflow-x:auto;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.step{padding:1.2rem;counter-increment:step;}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  display:block;font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.85;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem;}
+.step p{font-size:.88rem;margin:0;}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:560px){.steps{grid-template-columns:1fr;}}
+
+/* news */
+.news-item{padding:1.2rem;display:flex;flex-direction:column;height:100%;}
+.news-date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .5rem;}
+.news-item p{font-size:.9rem;margin:0;}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto;}
+.faq details[open] summary::after{content:"－";}
+.faq details[open]{border-color:#cfcff0;box-shadow:0 4px 16px rgba(108,92,231,.08);}
+.faq .faq-body{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--muted);}
+.faq summary:hover{background:#fafaff;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#463f7d 55%,#7a5cc4);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 14px 40px rgba(44,42,74,.22);
+}
+.cta h2{color:#fff;}
+.cta p{color:#dcdaf2;max-width:40rem;margin:0 auto 1.4rem;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35);}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+.cta-btns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+
+/* footer */
+.site-footer{background:#232241;color:#c9c8e0;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#a9a8c6;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#c9c8e0;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#9c9bbb;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(35,34,65,.95);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);border-color:var(--brand);color:var(--brand);}
+
+/* dialog */
+dialog{
+  border:0;border-radius:var(--radius);padding:0;max-width:min(34rem,92vw);
+  box-shadow:0 20px 60px rgba(35,34,65,.35);color:var(--ink);
+}
+dialog::backdrop{background:rgba(35,34,65,.55);}
+.dialog-inner{padding:1.4rem 1.5rem 1.5rem;}
+.dialog-inner h3{margin-bottom:.6rem;}
+.dialog-inner form{display:grid;gap:.7rem;}
+.dialog-inner label{font-size:.88rem;font-weight:700;color:var(--brand-deep);}
+.dialog-inner input,.dialog-inner select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;color:var(--ink);background:#fbfbff;
+}
+.dialog-inner input:focus,.dialog-inner select:focus{outline:0;border-color:var(--brand);}
+.dialog-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem;}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  .reveal{opacity:1;transform:none;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">枕</span>
+      二次元抱枕
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#products">抱枕系列</a></li>
+        <li><a href="#material">面料与填充</a></li>
+        <li><a href="#custom">定制流程</a></li>
+        <li><a href="#news">周边资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">动漫周边 · 睡眠抱枕 · 长条抱枕</span>
+        <h1 id="hero-title">把喜欢的角色，<span>抱进每一天的睡意里</span></h1>
+        <p class="hero-lead">二次元抱枕专注于动漫周边睡眠抱枕的研发与生产，从长条抱枕到等身抱枕，我们坚持亲肤面料、高弹回填与可拆洗设计，让追番的深夜和清晨的第一缕光，都有一份柔软的陪伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览抱枕系列</a>
+          <a class="btn btn-ghost" href="#custom">了解定制流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>9 年</b><span>专注二次元抱枕研发</span></div>
+          <div class="stat"><b>26 款</b><span>在售面料与填充组合</span></div>
+          <div class="stat"><b>40 万+</b><span>累计交付睡眠抱枕</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1000&q=70" width="1000" height="750" alt="卧室床上摆放的二次元抱枕与长条抱枕，呈现柔软亲肤的睡眠周边质感" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid reveal">
+        <div>
+          <div class="section-head">
+            <h2 id="about-title">从一张图稿到一款动漫周边睡眠抱枕</h2>
+            <p>二次元抱枕诞生于 2016 年，最初只是一间为同好打样的小工作室。我们相信，抱枕不只是摆在床角的装饰，而是二次元生活方式里最贴近身体感受的物件：它需要接得住一整晚的翻身，也要在白天成为房间的视觉主角。</p>
+          </div>
+          <ul class="about-list">
+            <li>自建打样间，图稿确认后 48 小时内输出面料与色彩小样。</li>
+            <li>所有长条抱枕与等身抱枕均采用可拆卸枕套结构，方便日常清洗。</li>
+            <li>填充方案按用途区分：睡眠支撑偏硬，靠背休闲偏软。</li>
+            <li>面向个人定制、同好社团与线下放映活动，提供批量与单件并行服务。</li>
+            <li>每批次出厂前做缝线拉力与面料色牢度抽检，并记录在订单档案中。</li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="工作台上摊开的动漫周边睡眠抱枕面料样本与缝制图稿，体现二次元抱枕的打样过程" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="products-title">长条抱枕与等身抱枕系列</h2>
+        <p>无论你偏爱随手的短款二次元抱枕、需要环抱感的长条抱枕，还是想拥有一只接近真人身高的等身抱枕，都可以在这里按用途、面料和尺寸筛选。点击标签快速归类，也可以在搜索框里输入关键词实时过滤。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="抱枕筛选与搜索">
+        <div class="chips" id="filterChips">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="long" type="button">长条抱枕</button>
+          <button class="chip" data-cat="body" type="button">等身抱枕</button>
+          <button class="chip" data-cat="small" type="button">短款抱枕</button>
+          <button class="chip" data-cat="set" type="button">睡眠组合</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索抱枕</label>
+          <input id="searchInput" type="search" placeholder="搜索面料、尺寸或用途" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite"></p>
+
+      <div class="grid-3" id="productGrid">
+
+        <article class="card p-card" data-cat="long" data-keys="环抱 长条 四季 高弹 亲肤 睡眠">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1616627561950-9f746e330187?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="长条二次元抱枕搭配莫兰迪色系床品，展示环抱睡姿的使用场景" loading="lazy">
+          </figure>
+          <span class="tag">长条抱枕</span>
+          <h3>夜航者长条抱枕 160cm</h3>
+          <p>加长环抱结构，中段填充略微加密，侧睡时能承托腰背。枕套为磨毛亲肤面料，适合四季使用。</p>
+          <div class="p-meta"><span>160×45cm · 可拆洗</span><span>参考 ¥269</span></div>
+          <div class="p-actions">
+            <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">128</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-cat="body" data-keys="等身 大尺寸 立体 抱枕 支撑 装饰">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1616628188859-7a11abb6fcc9?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="等身抱枕靠在床头，呈现接近真人身高的动漫周边抱枕比例" loading="lazy">
+          </figure>
+          <span class="tag">等身抱枕</span>
+          <h3>星轨等身抱枕 150cm</h3>
+          <p>全身立体裁剪，头部分区填充让枕形更挺括。适合作为房间视觉焦点，也可作为阅读靠背。</p>
+          <div class="p-meta"><span>150×50cm · 三区填充</span><span>参考 ¥459</span></div>
+          <div class="p-actions">
+            <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">96</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-cat="small" data-keys="短款 便携 午睡 沙发 小抱枕 亲肤">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="短款二次元抱枕放在沙发上，用于午睡与客厅休闲" loading="lazy">
+          </figure>
+          <span class="tag">短款抱枕</span>
+          <h3>午后短款睡眠抱枕 55cm</h3>
+          <p>轻量短款，抱枕整体不超过 400g，随手就能放进背包。沙发午睡和短途出行都合适。</p>
+          <div class="p-meta"><span>55×35cm · 轻量填充</span><span>参考 ¥129</span></div>
+          <div class="p-actions">
+            <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">211</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-cat="set" data-keys="睡眠 组合 长条 颈椎 侧睡 套装">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="由长条抱枕与短款抱枕组成的二次元睡眠组合套装" loading="lazy">
+          </figure>
+          <span class="tag">睡眠组合</span>
+          <h3>深眠套装：长条 + 短款</h3>
+          <p>一支长条抱枕负责身体支撑，一支短款抱枕用于手臂与颈部过渡，适合习惯侧睡与抱睡的人群。</p>
+          <div class="p-meta"><span>160cm + 55cm · 双件装</span><span>参考 ¥369</span></div>
+          <div class="p-actions">
+            <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">154</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-cat="long" data-keys="绒面 冬季 保暖 长条 动漫周边">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="冬季绒面长条二次元抱枕面料特写，突出保暖与柔软手感" loading="lazy">
+          </figure>
+          <span class="tag">长条抱枕</span>
+          <h3>暖绒长条抱枕 180cm</h3>
+          <p>短绒面料带轻微蓄热感，枕套内侧光滑不摩擦皮肤，冬季抱睡的手感更柔和。</p>
+          <div class="p-meta"><span>180×50cm · 冬季面料</span><span>参考 ¥319</span></div>
+          <div class="p-actions">
+            <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">73</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-cat="body" data-keys="透气 夏季 等身 凉感 面料">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550572017-edd951b55104?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="透气凉感面料等身抱枕，适合夏季卧室使用" loading="lazy">
+          </figure>
+          <span class="tag">等身抱枕</span>
+          <h3>晴空透气等身抱枕 140cm</h3>
+          <p>高透气针织外套，夏季贴身不闷。填充采用可恢复弹性纤维，久压后回弹速度更快。</p>
+          <div class="p-meta"><span>140×48cm · 夏季面料</span><span>参考 ¥419</span></div>
+          <div class="p-actions">
+            <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">88</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResult" hidden>没有找到匹配的抱枕，试试“长条”“等身”“睡眠”“绒面”这类关键词。</div>
+    </div>
+  </section>
+
+  <section id="material" aria-labelledby="material-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="material-title">面料、填充与尺寸参数一次看清</h2>
+        <p>二次元抱枕的舒适度，取决于面料触感、填充密度与枕形的配合。下表整理了我们在售的主流组合，选购时可直接对照自己的使用场景。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="spec-table">
+          <caption class="sr-only">二次元抱枕面料、填充与尺寸对照表</caption>
+          <tbody>
+            <tr><th scope="row">亲肤磨毛面料</th><td>细腻短绒，触感偏暖，适合秋冬睡眠抱枕与长条抱枕日常使用，不易起球。</td></tr>
+            <tr><th scope="row">透气针织面料</th><td>弹性回复好、排湿快，适合夏季等身抱枕与易出汗人群，贴身不闷。</td></tr>
+            <tr><th scope="row">高弹环保填充</th><td>回弹快、支撑稳定，适合等身抱枕与需要承托腰背的长条抱枕。</td></tr>
+            <tr><th scope="row">轻量纤维填充</th><td>重量轻、蓬松度高，主要用于短款动漫周边抱枕与靠垫。</td></tr>
+            <tr><th scope="row">常见尺寸</th><td>短款 55×35cm；长条 140–180cm；等身 140–160cm，可按身高与床型微调。</td></tr>
+            <tr><th scope="row">洗护方式</th><td>枕套可拆机洗，水温不超过 40℃；内芯建议阴干通风，避免暴晒与暴拧。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="custom" aria-labelledby="custom-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="custom-title">四步完成二次元抱枕定制</h2>
+        <p>从图稿到成品，我们把流程拆成四个清晰节点，每个节点都会给出实物或照片确认，减少反复沟通的成本。</p>
+      </div>
+      <div class="steps reveal">
+        <div class="card step">
+          <h3>提交图稿与用途</h3>
+          <p>说明抱枕是用于睡眠支撑、沙发靠背还是纯粹陈列，我们会据此建议长条或等身比例。</p>
+        </div>
+        <div class="card step">
+          <h3>确认面料与色彩</h3>
+          <p>收到图稿后提供面料小样与色彩稿，确认印花边缘、渐变与肤色过渡是否符合预期。</p>
+        </div>
+        <div class="card step">
+          <h3>打样与手感确认</h3>
+          <p>制作单件样枕，复核缝线、填充密度与整体枕形，必要时调整头部或腰部的填充区域。</p>
+        </div>
+        <div class="card step">
+          <h3>批量生产与交付</h3>
+          <p>样枕确认后进入生产，出厂前做抽检并生成洗护卡。个人单件与同好社团批量均可安排。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="news-title">周边资讯与使用笔记</h2>
+        <p>关于二次元抱枕的材料更新、使用技巧与线下活动记录，我们在这里持续分享。</p>
+      </div>
+      <div class="grid-2 reveal">
+        <article class="card news-item">
+          <span class="news-date">2026.11.18</span>
+          <h3>冬春面料更新：磨毛长条抱枕进入常规供货</h3>
+          <p>新一批磨毛面料在耐磨与色牢度测试中的表现更稳定，已覆盖 160cm 与 180cm 两个长条抱枕规格，触感偏暖但对鼻炎人群更友好。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026.10.26</span>
+          <h3>等身抱枕尺寸选择：身高与床型的对应关系</h3>
+          <p>我们整理了 140cm、150cm、160cm 三档等身抱枕在不同床宽下的摆放建议，帮助你判断多长的枕形才不会遮挡床头插座与阅读灯。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026.09.09</span>
+          <h3>同好社团线下放映活动抱枕布置记录</h3>
+          <p>一次 60 人的线下放映活动里，我们用短款抱枕做座位区靠垫、长条抱枕做拍照背景，分享了搬运、清洁与临时收纳的现场经验。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026.08.02</span>
+          <h3>夏季洗护提醒：枕套与内芯分开处理</h3>
+          <p>高温天里枕套更容易吸附汗渍，建议每周拆洗一次外套，内芯则放在通风处阴干。正确洗护能让等身抱枕的填充回弹维持更久。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="faq-title">关于二次元抱枕的常见问题</h2>
+        <p>点击问题展开答案，关于尺寸、面料、清洗与定制的疑问大多可以在这里找到答案。</p>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>长条抱枕和等身抱枕应该怎么选？</summary>
+          <div class="faq-body">如果主要用于侧睡、抱睡的睡眠支撑，长条抱枕更轻便，翻身时不容易被压住；如果想作为房间视觉中心，或需要大面积靠背，等身抱枕的枕形更完整。两者也常搭配使用，长条负责身体支撑，等身负责背景陈列。</div>
+        </details>
+        <details>
+          <summary>二次元抱枕的枕套可以机洗吗？</summary>
+          <div class="faq-body">可以。所有在售枕套均为可拆卸结构，建议使用洗衣袋、水温不超过 40℃，选择轻柔程序。印花面避免与深色衣物同洗，晾干时避免长时间暴晒，防止色彩发白。</div>
+        </details>
+        <details>
+          <summary>定制动漫周边睡眠抱枕需要多长时间？</summary>
+          <div class="faq-body">单件定制从图稿确认开始，通常 3 个工作日出小样，样枕确认后 5 至 7 天完成成品；同好社团或活动批量订单会提前评估排产周期，并在报价时写明交付时间。</div>
+        </details>
+        <details>
+          <summary>抱枕用久了会塌陷吗？</summary>
+          <div class="faq-body">高弹填充在长期受压后会出现自然的蓬松度下降，这是正常现象。定期把内芯取出轻拍、放在通风处阴干，并避免长时间重物压覆，可以让等身抱枕的枕形恢复得更好。</div>
+        </details>
+        <details>
+          <summary>收到抱枕后不太满意怎么办？</summary>
+          <div class="faq-body">未拆封且不影响二次销售的商品，可在签收后 7 天内申请退换。定制类抱枕因涉及图稿与面料裁切，签收后若发现缝线、印花错位等制作问题，请联系客服并提供照片，我们会安排返修或重做。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2 id="contact-title">开始你的二次元抱枕定制</h2>
+        <p>把角色图稿、期望尺寸与使用场景告诉我们，我们会在一个工作日内回复面料建议与报价。个人收藏、社团活动与线下布置需求都欢迎咨询。</p>
+        <div class="cta-btns">
+          <button class="btn btn-primary" type="button" id="openDialog">提交定制咨询</button>
+          <a class="btn btn-ghost" href="mailto:hello@example.com">发送邮件</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>二次元抱枕</h3>
+        <p>专注动漫周边睡眠抱枕、长条抱枕与等身抱枕定制，以亲肤面料、稳定填充和可拆洗结构，陪伴每一段追番与安睡时光。</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#products">长条抱枕</a></li>
+          <li><a href="#products">等身抱枕</a></li>
+          <li><a href="#products">短款抱枕</a></li>
+          <li><a href="#products">睡眠组合</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#material">面料与填充</a></li>
+          <li><a href="#custom">定制流程</a></li>
+          <li><a href="#news">周边资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">定制咨询</a></li>
+          <li><a href="#contact">售后说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 二次元抱枕 · 动漫周边睡眠抱枕与长条抱枕定制</span>
+      <span>页面更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<dialog id="consultDialog" aria-labelledby="dialogTitle">
+  <div class="dialog-inner">
+    <h3 id="dialogTitle">提交定制咨询</h3>
+    <form id="consultForm" method="dialog">
+      <label for="cName">称呼</label>
+      <input id="cName" name="name" type="text" placeholder="如何称呼你" required>
+      <label for="cType">抱枕类型</label>
+      <select id="cType" name="type">
+        <option>长条抱枕</option>
+        <option>等身抱枕</option>
+        <option>短款抱枕</option>
+        <option>睡眠组合套装</option>
+      </select>
+      <label for="cNote">需求说明</label>
+      <input id="cNote" name="note" type="text" placeholder="例如：160cm 长条、冬季磨毛面料">
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" type="button" id="cancelDialog">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .p-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = (card.textContent + ' ' + card.dataset.keys).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.hidden = shown !== 0;
+    resultNote.textContent = shown === cards.length
+      ? '共展示 ' + cards.length + ' 款抱枕，可用标签或搜索进一步筛选。'
+      : '当前筛选结果：' + shown + ' 款抱枕。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选抱枕');
+    }else{
+      showToast('请输入面料、尺寸或用途关键词');
+    }
+  });
+  applyFilter();
+
+  /* 点赞与收藏状态 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        countEl.textContent = n + 1;
+        btn.innerHTML = '♥ 已喜欢 <span class="like-count">' + (n + 1) + '</span>';
+        showToast('已加入喜欢');
+      }else{
+        countEl.textContent = n - 1;
+        btn.innerHTML = '♡ 喜欢 <span class="like-count">' + (n - 1) + '</span>';
+        showToast('已取消喜欢');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏到你的抱枕清单');
+      }else{
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 咨询弹窗 */
+  var dialog = document.getElementById('consultDialog');
+  var openDialog = document.getElementById('openDialog');
+  var cancelDialog = document.getElementById('cancelDialog');
+  var consultForm = document.getElementById('consultForm');
+  openDialog.addEventListener('click', function(){
+    if(typeof dialog.showModal === 'function'){ dialog.showModal(); }
+    else{ showToast('请通过邮件联系我们'); }
+  });
+  cancelDialog.addEventListener('click', function(){ dialog.close(); });
+  consultForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim() || '朋友';
+    dialog.close();
+    consultForm.reset();
+    showToast(name + '，咨询已提交，我们会尽快回复');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
